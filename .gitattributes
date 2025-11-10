@@ -1,0 +1,15 @@
+# Normalize text files to LF in the repo
+* text=auto
+
+# Shell scripts keep LF
+*.sh text eol=lf
+
+# Batch files use CRLF on Windows
+*.bat text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
